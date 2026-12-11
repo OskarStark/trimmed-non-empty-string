@@ -15,17 +15,17 @@
     ],
     "require": {
         "php": ">=8.2",
-        "symfony/string": "^6.0 || ^7.0 || ^8.0",
+        "symfony/string": "^6.4 || ^7.0 || ^8.0",
         "webmozart/assert": "^1.11 || ^2.0"
     },
     "require-dev": {
-        "ergebnis/composer-normalize": "^2.45",
-        "ergebnis/data-provider": "^3.2",
-        "ergebnis/php-cs-fixer-config": "^6.58",
+        "ergebnis/composer-normalize": "^2.59",
+        "ergebnis/data-provider": "^3.9",
+        "ergebnis/php-cs-fixer-config": "^6.69",
         "fakerphp/faker": "^1.24",
-        "phpstan/phpstan": "^2.1",
-        "phpunit/phpunit": "^10.5",
-        "rector/rector": "^2.3"
+        "phpstan/phpstan": "^2.4",
+        "phpunit/phpunit": "^11.5 || ^12.5",
+        "rector/rector": "^2.9"
     },
     "autoload": {
         "psr-4": {

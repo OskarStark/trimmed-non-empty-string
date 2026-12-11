@@ -61,7 +61,7 @@ composer normalize
 
 ## Testing Guidelines
 
-- Uses PHPUnit 10 with PHP attributes (`#[Test]`, `#[DataProvider]`)
+- Uses PHPUnit 11.5 / 12 with PHP attributes (`#[Test]`, `#[DataProvider]`)
 - Leverages `ergebnis/data-provider` for common test data (StringProvider, IntProvider, etc.)
 - Uses Faker for generating test data (`Factory::create()`)
 - Tests should use `assertSame()` for strict comparisons
@@ -82,4 +82,4 @@ composer normalize
 GitHub Actions runs on push to main and pull requests:
 1. **Coding Standards**: Validates composer.json, checks composer normalize, runs PHP CS Fixer
 2. **Static Analysis**: Runs PHPStan with max level
-3. **Tests**: Matrix testing across PHP 8.2, 8.3, 8.4, 8.5 with lowest and highest dependencies
+3. **Tests**: Matrix testing across PHP 8.2, 8.3, 8.4, 8.5, 8.6 with lowest and highest dependencies
