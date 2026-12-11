@@ -61,7 +61,7 @@ composer normalize
 
 ## Testing Guidelines
 
-- Uses PHPUnit 10 with PHP attributes (`#[Test]`, `#[DataProvider]`)
+- Uses PHPUnit 11.5 / 12 with PHP attributes (`#[Test]`, `#[DataProvider]`)
 - Leverages `ergebnis/data-provider` for common test data (StringProvider, IntProvider, etc.)
 - Uses Faker for generating test data (`Factory::create()`)
 - Tests should use `assertSame()` for strict comparisons

@@ -24,7 +24,7 @@
         "ergebnis/php-cs-fixer-config": "^6.69",
         "fakerphp/faker": "^1.24",
         "phpstan/phpstan": "^2.4",
-        "phpunit/phpunit": "^10.5",
+        "phpunit/phpunit": "^11.5 || ^12.5",
         "rector/rector": "^2.9"
     },
     "autoload": {
