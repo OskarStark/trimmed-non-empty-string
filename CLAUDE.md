@@ -82,4 +82,4 @@ composer normalize
 GitHub Actions runs on push to main and pull requests:
 1. **Coding Standards**: Validates composer.json, checks composer normalize, runs PHP CS Fixer
 2. **Static Analysis**: Runs PHPStan with max level
-3. **Tests**: Matrix testing across PHP 8.2, 8.3, 8.4, 8.5 with lowest and highest dependencies
+3. **Tests**: Matrix testing across PHP 8.2, 8.3, 8.4, 8.5, 8.6 with lowest and highest dependencies
